@@ -1,0 +1,1859 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>পাঠ্য পুস্তক তালিকা ও বিক্রয় হিসাব - ২০২৭ (ষষ্ঠ শ্রেণী)</title>
+  <style>
+    :root {
+      --blue-700: #1d4ed8;
+      --blue-800: #1e40af;
+      --indigo-800: #3730a3;
+      --blue-50: #eff6ff;
+      --blue-100: #dbeafe;
+      --blue-200: #bfdbfe;
+      --blue-300: #93c5fd;
+      --blue-900: #1e3a8a;
+      --blue-950: #172554;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-500: #64748b;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-800: #1e293b;
+      --slate-900: #0f172a;
+      --slate-950: #020617;
+      --emerald-400: #34d399;
+      --emerald-500: #10b981;
+      --emerald-600: #059669;
+      --emerald-700: #047857;
+      --amber-50: #fffbeb;
+      --amber-100: #fef3c7;
+      --amber-200: #fde68a;
+      --amber-300: #fcd34d;
+      --amber-700: #b45309;
+      --amber-800: #92400e;
+      --amber-900: #78350f;
+      --red-50: #fef2f2;
+      --red-100: #fee2e2;
+      --red-200: #fecaca;
+      --red-600: #dc2626;
+      --red-700: #b91c1c;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans Bengali", "Hind Siliguri", "Nirmala UI", "Kohinoor Bangla", "Vrinda", "SolaimanLipi", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, #f0f4f8 0%, #e6eef7 100%);
+      color: var(--slate-800);
+      min-height: 100vh;
+      line-height: 1.45;
+      padding-bottom: 92px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hidden { display: none !important; }
+    .tabular { font-variant-numeric: tabular-nums; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    .container {
+      max-width: 1024px;
+      margin: 0 auto;
+      padding: 16px 12px 24px;
+    }
+
+    .main-card {
+      background: #fff;
+      border-radius: 16px;
+      border: 1px solid var(--slate-200);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+      overflow: hidden;
+    }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(90deg, var(--blue-700) 0%, var(--blue-800) 55%, var(--indigo-800) 100%);
+      color: #fff;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      background: rgba(255, 255, 255, 0.2);
+      color: #eff6ff;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #dbeafe;
+      font-weight: 500;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: rgba(23, 37, 84, 0.35);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      align-self: flex-start;
+      gap: 2px;
+    }
+    .tab-btn {
+      border: 0;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: inherit;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .tab-active {
+      background: #fff;
+      color: var(--blue-800);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+    }
+    .tab-inactive {
+      background: transparent;
+      color: #e0e7ff;
+    }
+    .tab-inactive:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+    }
+    .badge-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--emerald-400);
+      color: var(--slate-900);
+    }
+
+    /* Notice strip */
+    .notice-bar {
+      padding: 8px 16px;
+      background: var(--amber-50);
+      border-bottom: 1px solid #fde68a;
+      font-size: 12px;
+      color: var(--amber-900);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .notice-status {
+      color: var(--amber-700);
+      font-weight: 600;
+    }
+
+    /* Toolbar & Buttons */
+    .toolbar {
+      padding: 12px 16px;
+      background: var(--slate-50);
+      border-bottom: 1px solid var(--slate-200);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn {
+      border: 1px solid transparent;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.08s ease, border-color 0.15s ease;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-blue { background: #2563eb; color: #fff; }
+    .btn-blue:hover { background: var(--blue-700); }
+    .btn-white { background: #fff; color: var(--slate-700); border-color: var(--slate-300); }
+    .btn-white:hover { background: var(--slate-100); }
+    .btn-amber { background: var(--amber-50); color: var(--amber-800); border-color: var(--amber-300); }
+    .btn-amber:hover { background: var(--amber-100); }
+    .btn-emerald { background: var(--emerald-600); color: #fff; }
+    .btn-emerald:hover { background: var(--emerald-700); }
+    .btn-emerald-bright {
+      background: var(--emerald-500);
+      color: var(--slate-950);
+      font-weight: 700;
+      padding: 11px 20px;
+      font-size: 14px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(16, 185, 129, 0.25);
+    }
+    .btn-emerald-bright:hover { background: #059669; color: #fff; }
+    .btn-dark { background: var(--slate-800); color: #fff; }
+    .btn-dark:hover { background: var(--slate-900); }
+    .btn-red { background: var(--red-600); color: #fff; }
+    .btn-red:hover { background: var(--red-700); }
+    .btn-red-soft { background: var(--red-50); color: var(--red-700); border-color: var(--red-200); }
+    .btn-red-soft:hover { background: var(--red-100); }
+    .btn-sm { padding: 6px 10px; font-size: 12px; }
+
+    /* Live Summary Bar */
+    .live-bar {
+      padding: 11px 16px;
+      background: var(--blue-50);
+      border-bottom: 1px solid var(--blue-100);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--blue-950);
+    }
+    .live-breakdown {
+      display: none;
+      font-size: 12px;
+      color: var(--blue-700);
+      margin-left: 8px;
+    }
+    .live-total {
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--blue-900);
+    }
+
+    /* Form Box above book list */
+    .top-form {
+      padding: 14px 16px;
+      background: #fff;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate-600);
+      margin-bottom: 4px;
+    }
+    .input, .select {
+      width: 100%;
+      padding: 8px 11px;
+      font-size: 14px;
+      font-family: inherit;
+      border: 1px solid var(--slate-300);
+      border-radius: 8px;
+      background: var(--slate-50);
+      color: var(--slate-900);
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+    .input:focus, .select:focus {
+      background: #fff;
+      border-color: var(--blue-700);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+    }
+
+    /* Book list */
+    .list-head {
+      display: none;
+      background: var(--slate-100);
+      border-bottom: 1px solid var(--slate-200);
+      padding: 10px 24px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate-600);
+    }
+    .item-row {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--slate-200);
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease;
+    }
+    .row-selected { background: #fff; }
+    .row-selected:hover { background: #f0f7ff; }
+    .row-deselected { background: var(--slate-50); opacity: 0.6; }
+    .row-deselected .item-price {
+      text-decoration: line-through;
+      color: var(--slate-400);
+    }
+    .item-inner {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .item-check-wrap { padding-top: 2px; }
+    .checkbox-custom {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      accent-color: var(--blue-700);
+      margin: 0;
+    }
+    .item-serial-desktop { display: none; }
+    .item-main { flex: 1; min-width: 0; }
+    .item-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .item-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--slate-900);
+      line-height: 1.35;
+    }
+    .item-serial-mobile {
+      font-weight: 700;
+      color: var(--slate-500);
+      margin-right: 4px;
+    }
+    .item-badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 999px;
+      background: var(--amber-100);
+      color: var(--amber-800);
+      border: 1px solid var(--amber-200);
+      vertical-align: middle;
+    }
+    .item-price {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--slate-900);
+      white-space: nowrap;
+    }
+    .item-qty-desktop, .item-price-desktop { display: none; }
+    .item-qty-mobile {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--slate-500);
+    }
+    .qty-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .qty-select {
+      border: 1px solid var(--blue-300);
+      background: var(--blue-50);
+      color: var(--blue-900);
+      font-size: 14px;
+      font-weight: 700;
+      font-family: inherit;
+      border-radius: 8px;
+      padding: 4px 8px;
+      cursor: pointer;
+    }
+    .qty-print { display: none; font-weight: 600; font-size: 13px; }
+    .unit-note { font-size: 12px; color: var(--slate-500); white-space: nowrap; }
+    .single-unit { font-size: 12px; color: var(--slate-400); }
+
+    /* Note 16 */
+    .note-box {
+      padding: 14px 16px;
+      background: rgba(239, 246, 255, 0.7);
+      border-bottom: 1px solid var(--blue-200);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .note-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--blue-100);
+      color: var(--blue-800);
+      font-weight: 700;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .note-text {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--blue-950);
+    }
+    .note-sub {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--blue-700);
+    }
+
+    /* Bottom Save Bar */
+    .save-bar {
+      padding: 16px;
+      background: var(--slate-900);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .save-bar-label { font-size: 14px; color: var(--slate-300); }
+    .save-bar-label strong { color: #fff; }
+    .save-bar-breakdown { font-size: 12px; color: var(--slate-400); margin-top: 2px; }
+    .save-bar-right {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .save-total {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--emerald-400);
+      line-height: 1.1;
+    }
+
+    /* Records Tab */
+    .records-top {
+      padding: 16px;
+      background: var(--slate-50);
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .kpi-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .kpi-label { font-size: 12px; font-weight: 600; color: var(--slate-500); }
+    .kpi-val { font-size: 21px; font-weight: 700; margin-top: 4px; }
+    .kpi-sub { font-size: 11px; color: var(--slate-400); margin-top: 2px; }
+    .text-emerald { color: var(--emerald-700); }
+    .text-blue { color: var(--blue-700); }
+    .text-indigo { color: var(--indigo-800); }
+
+    .filter-bar {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .filter-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--slate-700);
+    }
+    .filter-left .select { width: auto; min-width: 170px; background: #fff; padding: 6px 10px; }
+
+    .section-block {
+      padding: 16px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .section-block:last-child { border-bottom: 0; }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--slate-900);
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--blue-100);
+      color: var(--blue-800);
+    }
+    .pill-muted {
+      background: var(--slate-100);
+      color: var(--slate-700);
+    }
+    .hint { font-size: 12px; color: var(--slate-500); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      background: #fff;
+    }
+    table.data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      text-align: left;
+    }
+    .data-table thead {
+      background: var(--slate-100);
+      color: var(--slate-600);
+      font-size: 12px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .data-table th, .data-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .data-table tbody tr:last-child td { border-bottom: 0; }
+    .text-center { text-align: center; }
+    .text-right { text-align: right; }
+    .row-click { cursor: pointer; }
+    .row-click:hover { background: var(--slate-50); }
+    .row-active-filter { background: var(--blue-50) !important; font-weight: 700; }
+    .row-zero { background: var(--slate-50); color: var(--slate-400); }
+    .empty-msg {
+      text-align: center;
+      color: var(--slate-400);
+      padding: 26px 12px;
+      font-size: 14px;
+    }
+
+    /* Receipts Cards */
+    .receipts-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .receipt-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .receipt-card:hover { border-color: var(--blue-300); }
+    .receipt-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .rec-no-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--blue-50);
+      color: var(--blue-800);
+      border: 1px solid var(--blue-200);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .rec-date { font-size: 12px; color: var(--slate-500); font-weight: 600; }
+    .rec-student { font-size: 14px; font-weight: 700; color: var(--slate-900); }
+    .rec-sub { font-size: 12px; color: var(--slate-500); margin-top: 4px; }
+    .receipt-right {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .rec-amount {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--emerald-700);
+    }
+
+    /* Mobile Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.96);
+      color: #fff;
+      border-top: 1px solid var(--slate-700);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 40;
+      box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.15);
+    }
+    .mobile-bar-count { font-size: 12px; color: var(--slate-300); }
+    .mobile-bar-total { font-size: 20px; font-weight: 700; color: var(--emerald-400); line-height: 1.15; }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      z-index: 50;
+    }
+    .modal-card {
+      background: #fff;
+      border-radius: 16px;
+      border: 1px solid var(--slate-200);
+      width: 100%;
+      max-width: 520px;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.28);
+    }
+    .modal-card-sm { max-width: 390px; padding: 20px; }
+    .modal-head {
+      background: var(--slate-900);
+      color: #fff;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .modal-head h3 { margin: 0; font-size: 16px; font-weight: 700; }
+    .modal-close {
+      background: transparent;
+      border: 0;
+      color: var(--slate-300);
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 0 4px;
+    }
+    .modal-close:hover { color: #fff; }
+    .modal-body { padding: 18px; overflow-y: auto; flex: 1; }
+    .modal-foot {
+      padding: 12px 18px;
+      background: var(--slate-50);
+      border-top: 1px solid var(--slate-200);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    /* Receipt inside modal */
+    .receipt-header-print {
+      text-align: center;
+      border-bottom: 1px dashed var(--slate-300);
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+    }
+    .receipt-header-print h4 { margin: 0; font-size: 18px; color: var(--slate-900); }
+    .receipt-header-print p { margin: 2px 0 0; font-size: 12px; color: var(--slate-500); }
+    .receipt-info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      font-size: 13px;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+    .receipt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .receipt-table th {
+      color: var(--slate-500);
+      border-bottom: 1px solid var(--slate-200);
+      padding: 6px 4px;
+    }
+    .receipt-table td {
+      border-bottom: 1px solid var(--slate-100);
+      padding: 7px 4px;
+    }
+    .receipt-total-row {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 2px solid var(--slate-900);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+    }
+    .receipt-total-row .big { font-size: 18px; font-weight: 700; color: var(--slate-900); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      background: var(--slate-900);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--slate-700);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      transform: translateY(-8px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 60;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Desktop */
+    @media (min-width: 640px) {
+      body { padding-bottom: 40px; }
+      .container { padding: 26px 20px 32px; }
+      .hero {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 28px;
+      }
+      .hero h1 { font-size: 27px; }
+      .notice-bar, .toolbar, .live-bar, .top-form, .note-box, .save-bar, .records-top, .section-block {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+      .live-breakdown { display: inline; }
+      .form-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+      .list-head {
+        display: grid;
+        grid-template-columns: 64px 56px 1fr 150px 140px;
+        align-items: center;
+      }
+      .item-row { padding: 13px 24px; }
+      .item-inner {
+        display: grid;
+        grid-template-columns: 64px 56px 1fr 150px 140px;
+        align-items: center;
+        gap: 0;
+      }
+      .item-check-wrap { display: flex; justify-content: center; padding-top: 0; }
+      .item-serial-desktop {
+        display: flex;
+        justify-content: center;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--slate-500);
+      }
+      .item-serial-mobile { display: none; }
+      .item-title-row .item-price { display: none; }
+      .item-qty-mobile { display: none; }
+      .item-qty-desktop { display: flex; justify-content: center; align-items: center; }
+      .item-price-desktop {
+        display: block;
+        text-align: right;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--slate-900);
+      }
+      .save-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .save-bar-right { justify-content: flex-end; }
+      .mobile-bar { display: none !important; }
+      .receipt-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .receipt-right { justify-content: flex-end; }
+    }
+
+    @media (min-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #fff !important;
+        padding: 0 !important;
+      }
+      .no-print { display: none !important; }
+      .main-card {
+        box-shadow: none !important;
+        border: 1px solid var(--slate-300) !important;
+      }
+      .row-deselected { display: none !important; }
+      .qty-select { display: none !important; }
+      .qty-print { display: inline !important; }
+      body.printing-receipt .container { display: none !important; }
+      body.printing-receipt #receipt-modal {
+        position: static !important;
+        background: transparent !important;
+        display: block !important;
+        padding: 0 !important;
+      }
+      body.printing-receipt #receipt-modal .modal-card {
+        box-shadow: none !important;
+        border: 1px solid var(--slate-300) !important;
+        max-width: 100% !important;
+        max-height: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="main-card">
+      <!-- Header -->
+      <div class="hero">
+        <div>
+          <span class="hero-badge">শিক্ষাবর্ষ ২০২৭</span>
+          
+          <h1>পাঠ্য পুস্তক তালিকা ও বিক্রয় হিসাব</h1>
+          <p>ষষ্ঠ শ্রেণী (Class VI) • সম্পূর্ণ অফলাইন • তারিখ অনুযায়ী রসিদ ও মোট হিসাব</p>
+        </div>
+        <div class="tabs no-print">
+          <button id="tab-sell" type="button" class="tab-btn tab-active">নতুন বিক্রয়</button>
+          <button id="tab-records" type="button" class="tab-btn tab-inactive">
+            <span>বিক্রয় হিসাব</span>
+            <span id="nav-receipt-badge" class="badge-count">০</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Notice -->
+      <div class="notice-bar no-print">
+        <span>সমস্ত রসিদ ও হিসাব ইন্টারনেট ছাড়াই এই ব্রাউজারে সেভ থাকে। ডাটা সুরক্ষিত রাখতে মাঝে মাঝে <strong>ব্যাকআপ (JSON/CSV)</strong> ডাউনলোড করে রাখুন।</span>
+        <span id="last-saved-indicator" class="notice-status">এখনো কোনো রসিদ সেভ করা হয়নি</span>
+      </div>
+
+      <!-- ==================== TAB 1: NEW SALE ==================== -->
+      <section id="view-sell">
+        <!-- Toolbar -->
+        <div class="toolbar no-print">
+          <div class="btn-group">
+            <button id="btn-select-all" type="button" class="btn btn-blue">সব নির্বাচন</button>
+            <button id="btn-deselect-all" type="button" class="btn btn-white">সব বাতিল</button>
+            <button id="btn-toggle-new" type="button" class="btn btn-amber">নতুনদের আইটেম বাদ দিন</button>
+          </div>
+          <div class="btn-group">
+            <button id="btn-reset" type="button" class="btn btn-white">রিসেট</button>
+            <button id="btn-copy" type="button" class="btn btn-emerald">হিসাব কপি</button>
+            <button id="btn-print" type="button" class="btn btn-dark">তালিকা প্রিন্ট</button>
+          </div>
+        </div>
+
+        <!-- Live Selection Bar -->
+        <div class="live-bar no-print">
+          <div>
+            নির্বাচিত: <strong id="header-count">১৫ টি আইটেম</strong>
+            <span id="header-breakdown" class="live-breakdown">বই ও অন্যান্য: ₹২,০১০.০০ • গণিত খাতা (12 × ₹30): ₹৩৬০.০০</span>
+          </div>
+          <div class="live-total tabular">মোট: <span id="header-total">₹২,৩৭০.০০</span></div>
+        </div>
+
+        <!-- Sale Date, Student Name & Receipt No (Right above book list) -->
+        <div class="top-form no-print">
+          <div class="form-grid">
+            <div class="field">
+              <label for="sale-date">বিক্রির তারিখ</label>
+              <input id="sale-date" type="date" class="input" />
+            </div>
+            <div class="field">
+              <label for="student-name">ছাত্র/ছাত্রীর নাম বা রোল (ঐচ্ছিক)</label>
+              <input id="student-name" type="text" placeholder="যেমন: অর্ণব দাস (রোল ১২)" class="input" />
+            </div>
+            <div class="field">
+              <label for="receipt-no">রসিদ নম্বর</label>
+              <input id="receipt-no" type="text" placeholder="যেমন: ১০১ (খালি রাখলে অটো নম্বর)" class="input mono" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Desktop List Header -->
+        <div class="list-head">
+          <div class="text-center">নির্বাচন</div>
+          <div class="text-center">ক্রমিক</div>
+          <div>পুস্তক / সামগ্রীর নাম</div>
+          <div class="text-center">সংখ্যা / একক মূল্য</div>
+          <div class="text-right">সম্ভাব্য মূল্য (₹)</div>
+        </div>
+
+        <!-- Items -->
+        <div id="items-container"></div>
+
+        <!-- Note 16 -->
+        <div class="note-box">
+          <span class="note-num">১৬</span>
+          <div>
+            <p class="note-text">পশ্চিমবঙ্গ সরকার কর্তৃক নির্দেশিত বইগুলি বিদ্যালয় থেকে দেওয়া হবে।</p>
+            <p class="note-sub">এটি মোট মূল্যের অন্তর্ভুক্ত নয়।</p>
+          </div>
+        </div>
+
+        <!-- Bottom Save Bar -->
+        <div class="save-bar no-print">
+          <div>
+            <div class="save-bar-label">মোট বিল (<strong id="footer-count">১৫</strong> টি আইটেম)</div>
+            <div id="footer-breakdown" class="save-bar-breakdown">বই ও অন্যান্য: ₹২,০১০.০০ • গণিত খাতা (12 × ₹30): ₹৩৬০.০০</div>
+          </div>
+          <div class="save-bar-right">
+            <div id="footer-total" class="save-total tabular">₹২,৩৭০.০০</div>
+            <button id="btn-save-receipt" type="button" class="btn btn-emerald-bright">রসিদ ও বিক্রয় সেভ করুন</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: RECORDS ==================== -->
+      <section id="view-records" class="hidden">
+        <div class="records-top">
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label">শেষ তারিখ পর্যন্ত মোট Amount</div>
+              <div id="kpi-grand-total" class="kpi-val text-emerald tabular">₹০.০০</div>
+              <div id="kpi-date-range" class="kpi-sub">কোনো বিক্রয় নেই</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">মোট রসিদ সংখ্যা</div>
+              <div id="kpi-receipt-count" class="kpi-val text-blue tabular">০</div>
+              <div class="kpi-sub">সব সংরক্ষিত রসিদ</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">মোট বই/সামগ্রী বিক্রি</div>
+              <div id="kpi-total-units" class="kpi-val text-indigo tabular">০ টি</div>
+              <div class="kpi-sub">গণিত খাতার সংখ্যাসহ</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">মোট বিক্রির দিন</div>
+              <div id="kpi-total-days" class="kpi-val tabular">০ দিন</div>
+              <div id="kpi-latest-day-amount" class="kpi-sub">শেষ দিন: ₹০.০০</div>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-left">
+              <label for="filter-date">তারিখ ফিল্টার:</label>
+              <select id="filter-date" class="select">
+                <option value="ALL">সব তারিখ</option>
+              </select>
+              <button id="btn-clear-filter" type="button" class="btn btn-white btn-sm hidden">সব দেখুন</button>
+            </div>
+            <div class="btn-group">
+              <button id="btn-export-csv" type="button" class="btn btn-emerald">CSV এক্সপোর্ট</button>
+              <button id="btn-backup-json" type="button" class="btn btn-blue">ব্যাকআপ (JSON)</button>
+              <label class="btn btn-white" style="cursor:pointer;">
+                রিস্টোর (JSON)
+                <input id="input-restore-json" type="file" accept=".json,application/json" class="hidden" />
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daily Summary -->
+        <div class="section-block">
+          <div class="section-head">
+            <h2>প্রতিদিনের মোট Amount ও ক্রমযোজিত হিসাব</h2>
+            <span class="hint">যেকোনো তারিখে ক্লিক করে ফিল্টার করুন</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>তারিখ</th>
+                  <th class="text-center">রসিদ</th>
+                  <th class="text-center">বিক্রিত সংখ্যা</th>
+                  <th class="text-right">ঐ দিনের মোট (₹)</th>
+                  <th class="text-right">ঐ তারিখ পর্যন্ত মোট (₹)</th>
+                </tr>
+              </thead>
+              <tbody id="daily-summary-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Item Summary -->
+        <div class="section-block" style="background: rgba(248, 250, 252, 0.7);">
+          <div class="section-head">
+            <h2>কোন বই কতগুলো বিক্রি হয়েছে</h2>
+            <span id="item-summary-scope" class="pill">সব তারিখ</span>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="text-center" style="width:62px;">ক্রমিক</th>
+                  <th>পুস্তক / সামগ্রীর নাম</th>
+                  <th class="text-center">বিক্রিত সংখ্যা</th>
+                  <th class="text-right">মোট মূল্য (₹)</th>
+                </tr>
+              </thead>
+              <tbody id="item-summary-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Receipts History -->
+        <div class="section-block">
+          <div class="section-head">
+            <h2>সংরক্ষিত রসিদের তালিকা</h2>
+            <span id="receipt-list-scope" class="pill pill-muted">০ টি রসিদ</span>
+          </div>
+          <div id="receipts-list" class="receipts-list"></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div id="mobile-bottom-bar" class="mobile-bar no-print">
+    <div>
+      <div class="mobile-bar-count">নির্বাচিত: <strong id="mobile-count" style="color:#fff;">১৫</strong> টি</div>
+      <div id="mobile-total" class="mobile-bar-total tabular">₹২,৩৭০.০০</div>
+    </div>
+    <button id="btn-mobile-save" type="button" class="btn btn-emerald-bright">রসিদ সেভ করুন</button>
+  </div>
+
+  <!-- Receipt View / Print Modal -->
+  <div id="receipt-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head no-print">
+        <h3>বিক্রয় রসিদ বিবরণ</h3>
+        <button id="btn-close-receipt-modal" type="button" class="modal-close" aria-label="বন্ধ করুন">&times;</button>
+      </div>
+      <div id="receipt-modal-content" class="modal-body"></div>
+      <div class="modal-foot no-print">
+        <button id="btn-copy-modal-receipt" type="button" class="btn btn-emerald">কপি করুন</button>
+        <button id="btn-print-modal-receipt" type="button" class="btn btn-dark">প্রিন্ট করুন</button>
+        <button id="btn-close-modal-footer" type="button" class="btn btn-white">বন্ধ করুন</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete Confirmation Modal -->
+  <div id="delete-modal" class="modal-backdrop no-print hidden">
+    <div class="modal-card modal-card-sm">
+      <h3 style="margin:0; font-size:18px; color:var(--slate-900);">রসিদটি মুছে ফেলবেন?</h3>
+      <p id="delete-modal-text" style="font-size:14px; color:var(--slate-600); margin:8px 0 0;">
+        এই রসিদটি মুছে ফেললে প্রতিদিনের হিসাব ও সর্বমোট Amount পুনরায় গণনা হবে।
+      </p>
+      <div style="margin-top:18px; display:flex; justify-content:flex-end; gap:8px;">
+        <button id="btn-cancel-delete" type="button" class="btn btn-white">বাতিল</button>
+        <button id="btn-confirm-delete" type="button" class="btn btn-red">হ্যাঁ, মুছে ফেলুন</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast no-print">হয়েছে!</div>
+
+  <script>
+    const STORAGE_KEY = 'class6_booklist_sales_2027_v1';
+
+    const INITIAL_ITEMS = [
+      { id: 1, serial: '১', name: 'রচনাবলী (বাংলা ব্যাকরণ) (৬)', price: 260, selected: true, isNewOnly: false },
+      { id: 2, serial: '২', name: 'Highlight Eng. Grammer (6)', price: 300, selected: true, isNewOnly: false },
+      { id: 3, serial: '৩', name: 'মানচিত্রে ভূগোল শিক্ষা (৬)', price: 250, selected: true, isNewOnly: false },
+      { id: 4, serial: '৪', name: 'মনীষীদের জীবন কথা (২)', price: 130, selected: true, isNewOnly: false },
+      { id: 5, serial: '৫', name: 'দেববাণী সংস্কৃতম (৫)', price: 90, selected: true, isNewOnly: false },
+      { id: 6, serial: '৬', name: 'Diamond Pencil Drawing (4)', price: 140, selected: true, isNewOnly: false },
+      { id: 7, serial: '৭', name: 'Running writing (6)', price: 70, selected: true, isNewOnly: false },
+      { id: 8, serial: '৮', name: 'বৈদিক গণিত প্রবেশিকা (৫)', price: 50, selected: true, isNewOnly: false },
+      { id: 9, serial: '৯', name: 'Computer (6)', price: 140, selected: true, isNewOnly: false },
+      { id: 10, serial: '১০', name: 'বোধমালা (৪)', price: 40, selected: true, isNewOnly: false },
+      { id: 11, serial: '১১', name: 'গণিত খাতা', price: 30, quantity: 12, hasQuantity: true, selected: true, isNewOnly: false },
+      { id: 12, serial: '১২', name: 'আঁকার খাতা', price: 70, selected: true, isNewOnly: false },
+      { id: 14, serial: '১৩', name: 'পরিচয় পত্র', price: 80, selected: true, isNewOnly: false },
+      { id: 15, serial: '১৪', name: 'বেল্ট ও ব্যাজ', badge: 'নতুনদের জন্য', price: 70, selected: true, isNewOnly: true },
+      { id: 16, serial: '১৫', name: 'ব্যাগ', badge: 'নতুনদের জন্য', price: 320, selected: true, isNewOnly: true }
+    ];
+
+    let items = INITIAL_ITEMS.map(item => ({ ...item }));
+    let receipts = [];
+    let filterDate = 'ALL';
+    let activeModalReceiptId = null;
+    let pendingDeleteId = null;
+
+    const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+    function toBn(val) {
+      return String(val).replace(/\d/g, d => bnDigits[d]);
+    }
+
+    function formatCurrencyBn(amount) {
+      const formatted = Number(amount || 0).toLocaleString('en-IN', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      });
+      return '₹' + toBn(formatted);
+    }
+
+    function getTodayISO() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function formatDateBn(isoDate) {
+      if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate || '';
+      const [y, m, d] = isoDate.split('-');
+      return toBn(`${d}-${m}-${y}`);
+    }
+
+    function getItemTotal(item) {
+      return item.hasQuantity ? item.price * item.quantity : item.price;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function loadReceipts() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) receipts = parsed;
+        }
+      } catch (err) {
+        receipts = [];
+      }
+      updateLastSavedIndicator();
+    }
+
+    function saveReceiptsToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(receipts));
+        updateLastSavedIndicator();
+        return true;
+      } catch (err) {
+        showToast('ব্রাউজার স্টোরেজে সেভ করা যায়নি!');
+        return false;
+      }
+    }
+
+    function updateLastSavedIndicator() {
+      const el = document.getElementById('last-saved-indicator');
+      el.textContent = receipts.length > 0
+        ? `মোট সেভ করা রসিদ: ${toBn(receipts.length)} টি`
+        : 'এখনো কোনো রসিদ সেভ করা হয়নি';
+      document.getElementById('nav-receipt-badge').textContent = toBn(receipts.length);
+    }
+
+    function generateNextReceiptNo(dateStr) {
+      const d = (dateStr || getTodayISO()).replace(/-/g, '');
+      const sameDay = receipts.filter(r => r.date === dateStr);
+      let maxNum = sameDay.length;
+      sameDay.forEach(r => {
+        const m = String(r.receiptNo || '').match(/(\d+)$/);
+        if (m) {
+          const n = parseInt(m[1], 10);
+          if (n > maxNum) maxNum = n;
+        }
+      });
+      return `REC-${d}-${String(maxNum + 1).padStart(3, '0')}`;
+    }
+
+    function setTab(tab) {
+      const sellSec = document.getElementById('view-sell');
+      const recSec = document.getElementById('view-records');
+      const tabSell = document.getElementById('tab-sell');
+      const tabRec = document.getElementById('tab-records');
+      const mobileBar = document.getElementById('mobile-bottom-bar');
+
+      if (tab === 'sell') {
+        sellSec.classList.remove('hidden');
+        recSec.classList.add('hidden');
+        mobileBar.classList.remove('hidden');
+        tabSell.className = 'tab-btn tab-active';
+        tabRec.className = 'tab-btn tab-inactive';
+      } else {
+        sellSec.classList.add('hidden');
+        recSec.classList.remove('hidden');
+        mobileBar.classList.add('hidden');
+        tabSell.className = 'tab-btn tab-inactive';
+        tabRec.className = 'tab-btn tab-active';
+        renderRecords();
+      }
+    }
+
+    function renderSellList() {
+      const container = document.getElementById('items-container');
+      container.innerHTML = '';
+
+      let grandTotal = 0;
+      let selectedCount = 0;
+      let mathNotebookTotal = 0;
+      let otherTotal = 0;
+      let mathQty = 12;
+
+      items.forEach(item => {
+        const lineTotal = getItemTotal(item);
+        if (item.selected) {
+          grandTotal += lineTotal;
+          selectedCount += 1;
+          if (item.hasQuantity) {
+            mathNotebookTotal = lineTotal;
+            mathQty = item.quantity;
+          } else {
+            otherTotal += lineTotal;
+          }
+        }
+
+        const row = document.createElement('div');
+        row.className = `item-row ${item.selected ? 'row-selected' : 'row-deselected'}`;
+        row.dataset.id = String(item.id);
+
+        let qtyControlHtml = '';
+        if (item.hasQuantity) {
+          const options = [];
+          for (let q = 1; q <= 30; q++) {
+            const sel = q === item.quantity ? 'selected' : '';
+            options.push(`<option value="${q}" ${sel}>${q} টি</option>`);
+          }
+          qtyControlHtml = `
+            <div class="qty-inline" data-stop-toggle="true">
+              <select data-qty-id="${item.id}" aria-label="গণিত খাতার সংখ্যা" class="qty-select">
+                ${options.join('')}
+              </select>
+              <span class="qty-print">${item.quantity} টি</span>
+              <span class="unit-note">× ₹${item.price}</span>
+            </div>
+          `;
+        } else {
+          qtyControlHtml = `<span class="single-unit">১ টি</span>`;
+        }
+
+        const badgeHtml = item.badge
+          ? `<span class="item-badge">${item.badge}</span>`
+          : '';
+
+        row.innerHTML = `
+          <div class="item-inner">
+            <div class="item-check-wrap">
+              <input
+                type="checkbox"
+                data-check-id="${item.id}"
+                class="checkbox-custom"
+                ${item.selected ? 'checked' : ''}
+                aria-label="${item.name} নির্বাচন করুন"
+              />
+            </div>
+            <div class="item-serial-desktop">${item.serial}।</div>
+            <div class="item-main">
+              <div class="item-title-row">
+                <div class="item-name">
+                  <span class="item-serial-mobile">${item.serial}।</span>${item.name}${badgeHtml}
+                </div>
+                <div class="item-price tabular">${formatCurrencyBn(lineTotal)}</div>
+              </div>
+              ${item.hasQuantity ? `
+                <div class="item-qty-mobile">
+                  <span>সংখ্যা:</span>
+                  ${qtyControlHtml}
+                </div>
+              ` : ''}
+            </div>
+            <div class="item-qty-desktop">${qtyControlHtml}</div>
+            <div class="item-price-desktop item-price tabular">${formatCurrencyBn(lineTotal)}</div>
+          </div>
+        `;
+
+        container.appendChild(row);
+      });
+
+      container.querySelectorAll('[data-id]').forEach(rowEl => {
+        rowEl.addEventListener('click', (e) => {
+          if (e.target.closest('[data-stop-toggle="true"]') || e.target.matches('select, option')) return;
+          const id = Number(rowEl.dataset.id);
+          const item = items.find(i => i.id === id);
+          if (!item) return;
+          if (e.target.matches('input[type="checkbox"]')) {
+            item.selected = e.target.checked;
+          } else {
+            item.selected = !item.selected;
+          }
+          renderSellList();
+        });
+      });
+
+      container.querySelectorAll('select[data-qty-id]').forEach(selectEl => {
+        selectEl.addEventListener('change', (e) => {
+          const id = Number(selectEl.dataset.qtyId);
+          const item = items.find(i => i.id === id);
+          if (!item) return;
+          const qty = Math.max(1, parseInt(e.target.value, 10) || 12);
+          item.quantity = qty;
+          item.selected = true;
+          renderSellList();
+        });
+      });
+
+      const totalFormatted = formatCurrencyBn(grandTotal);
+      const countBn = toBn(selectedCount);
+
+      document.getElementById('header-total').textContent = totalFormatted;
+      document.getElementById('header-count').textContent = `${countBn} টি আইটেম`;
+      document.getElementById('footer-total').textContent = totalFormatted;
+      document.getElementById('footer-count').textContent = countBn;
+      document.getElementById('mobile-total').textContent = totalFormatted;
+      document.getElementById('mobile-count').textContent = countBn;
+
+      const mathItem = items.find(i => i.id === 11);
+      const breakdownText = mathItem && mathItem.selected
+        ? `বই ও অন্যান্য: ${formatCurrencyBn(otherTotal)} • গণিত খাতা (${mathQty} × ₹30): ${formatCurrencyBn(mathNotebookTotal)}`
+        : `বই ও অন্যান্য: ${formatCurrencyBn(otherTotal)} • গণিত খাতা বাদ দেওয়া হয়েছে`;
+      document.getElementById('footer-breakdown').textContent = breakdownText;
+      document.getElementById('header-breakdown').textContent = breakdownText;
+
+      const newItems = items.filter(i => i.isNewOnly);
+      const allNewSelected = newItems.every(i => i.selected);
+      document.getElementById('btn-toggle-new').textContent = allNewSelected ? 'নতুনদের আইটেম বাদ দিন' : 'নতুনদের আইটেম যোগ করুন';
+    }
+
+    function saveCurrentSale() {
+      const selectedItems = items.filter(i => i.selected);
+      if (selectedItems.length === 0) {
+        showToast('অন্তত একটি বই বা সামগ্রী নির্বাচন করুন!');
+        return;
+      }
+
+      const saleDate = document.getElementById('sale-date').value || getTodayISO();
+      const studentName = document.getElementById('student-name').value.trim();
+      const receiptNoInput = document.getElementById('receipt-no');
+      const receiptNo = receiptNoInput.value.trim() || generateNextReceiptNo(saleDate);
+
+      const lineItems = selectedItems.map(i => ({
+        id: i.id,
+        serial: i.serial,
+        name: i.name,
+        badge: i.badge || '',
+        unitPrice: i.price,
+        qty: i.hasQuantity ? i.quantity : 1,
+        lineTotal: getItemTotal(i)
+      }));
+
+      const totalAmount = lineItems.reduce((sum, li) => sum + li.lineTotal, 0);
+      const totalUnits = lineItems.reduce((sum, li) => sum + li.qty, 0);
+
+      const receipt = {
+        id: 'r_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
+        receiptNo,
+        date: saleDate,
+        createdAt: new Date().toISOString(),
+        studentName,
+        items: lineItems,
+        totalAmount,
+        totalUnits
+      };
+
+      receipts.push(receipt);
+      if (!saveReceiptsToStorage()) return;
+
+      document.getElementById('student-name').value = '';
+      receiptNoInput.value = '';
+
+      showToast(`রসিদ ${receiptNo} (${formatCurrencyBn(totalAmount)}) সেভ হয়েছে!`);
+      openReceiptModal(receipt.id);
+    }
+
+    function renderRecords() {
+      const dateMap = new Map();
+      receipts.forEach(r => {
+        if (!dateMap.has(r.date)) {
+          dateMap.set(r.date, { date: r.date, receiptCount: 0, totalUnits: 0, dayTotal: 0 });
+        }
+        const entry = dateMap.get(r.date);
+        entry.receiptCount += 1;
+        entry.totalUnits += r.totalUnits || r.items.reduce((s, li) => s + li.qty, 0);
+        entry.dayTotal += Number(r.totalAmount || 0);
+      });
+
+      const datesAsc = Array.from(dateMap.values()).sort((a, b) => a.date.localeCompare(b.date));
+      let runningTotal = 0;
+      datesAsc.forEach(d => {
+        runningTotal += d.dayTotal;
+        d.cumulativeTotal = runningTotal;
+      });
+      const datesDesc = [...datesAsc].reverse();
+
+      const totalUnitsAll = receipts.reduce((s, r) => s + (r.totalUnits || r.items.reduce((a, b) => a + b.qty, 0)), 0);
+      document.getElementById('kpi-grand-total').textContent = formatCurrencyBn(runningTotal);
+      document.getElementById('kpi-receipt-count').textContent = toBn(receipts.length);
+      document.getElementById('kpi-total-units').textContent = `${toBn(totalUnitsAll)} টি`;
+      document.getElementById('kpi-total-days').textContent = `${toBn(datesAsc.length)} দিন`;
+
+      if (datesAsc.length > 0) {
+        const first = datesAsc[0].date;
+        const last = datesAsc[datesAsc.length - 1];
+        document.getElementById('kpi-date-range').textContent = first === last.date
+          ? `তারিখ: ${formatDateBn(first)}`
+          : `${formatDateBn(first)} থেকে ${formatDateBn(last.date)}`;
+        document.getElementById('kpi-latest-day-amount').textContent = `শেষ দিন (${formatDateBn(last.date)}): ${formatCurrencyBn(last.dayTotal)}`;
+      } else {
+        document.getElementById('kpi-date-range').textContent = 'কোনো বিক্রয় নেই';
+        document.getElementById('kpi-latest-day-amount').textContent = 'শেষ দিন: ₹০.০০';
+      }
+
+      const filterSelect = document.getElementById('filter-date');
+      const prevValue = filterDate;
+      filterSelect.innerHTML = '<option value="ALL">সব তারিখ</option>';
+      datesDesc.forEach(d => {
+        const opt = document.createElement('option');
+        opt.value = d.date;
+        opt.textContent = `${formatDateBn(d.date)} (${toBn(d.receiptCount)} টি রসিদ)`;
+        if (d.date === prevValue) opt.selected = true;
+        filterSelect.appendChild(opt);
+      });
+      if (filterDate !== 'ALL' && !dateMap.has(filterDate)) {
+        filterDate = 'ALL';
+        filterSelect.value = 'ALL';
+      }
+      document.getElementById('btn-clear-filter').classList.toggle('hidden', filterDate === 'ALL');
+
+      const dailyBody = document.getElementById('daily-summary-body');
+      dailyBody.innerHTML = '';
+      if (datesDesc.length === 0) {
+        dailyBody.innerHTML = '<tr><td colspan="5" class="empty-msg">এখনো কোনো বিক্রয় রেকর্ড সেভ করা হয়নি। “নতুন বিক্রয়” ট্যাব থেকে রসিদ সেভ করুন।</td></tr>';
+      } else {
+        datesDesc.forEach(d => {
+          const isActive = filterDate === d.date;
+          const tr = document.createElement('tr');
+          tr.className = `row-click ${isActive ? 'row-active-filter' : ''}`;
+          tr.innerHTML = `
+            <td style="white-space:nowrap;">${formatDateBn(d.date)}</td>
+            <td class="text-center">${toBn(d.receiptCount)}</td>
+            <td class="text-center">${toBn(d.totalUnits)} টি</td>
+            <td class="text-right tabular">${formatCurrencyBn(d.dayTotal)}</td>
+            <td class="text-right tabular text-emerald" style="font-weight:700;">${formatCurrencyBn(d.cumulativeTotal)}</td>
+          `;
+          tr.addEventListener('click', () => {
+            filterDate = filterDate === d.date ? 'ALL' : d.date;
+            renderRecords();
+          });
+          dailyBody.appendChild(tr);
+        });
+      }
+
+      const filteredReceipts = filterDate === 'ALL'
+        ? [...receipts]
+        : receipts.filter(r => r.date === filterDate);
+
+      filteredReceipts.sort((a, b) => {
+        if (b.date !== a.date) return b.date.localeCompare(a.date);
+        return (b.createdAt || '').localeCompare(a.createdAt || '');
+      });
+
+      const scopeLabel = filterDate === 'ALL' ? 'সব তারিখ' : `তারিখ: ${formatDateBn(filterDate)}`;
+      document.getElementById('item-summary-scope').textContent = scopeLabel;
+      document.getElementById('receipt-list-scope').textContent = `${toBn(filteredReceipts.length)} টি রসিদ`;
+
+      const itemAgg = new Map();
+      INITIAL_ITEMS.forEach(base => {
+        itemAgg.set(base.id, { serial: base.serial, name: base.name, qty: 0, total: 0 });
+      });
+      filteredReceipts.forEach(r => {
+        r.items.forEach(li => {
+          if (!itemAgg.has(li.id)) {
+            itemAgg.set(li.id, { serial: li.serial || '-', name: li.name, qty: 0, total: 0 });
+          }
+          const entry = itemAgg.get(li.id);
+          entry.qty += Number(li.qty || 0);
+          entry.total += Number(li.lineTotal || 0);
+        });
+      });
+
+      const itemBody = document.getElementById('item-summary-body');
+      itemBody.innerHTML = '';
+      itemAgg.forEach(entry => {
+        const tr = document.createElement('tr');
+        if (entry.qty === 0) tr.className = 'row-zero';
+        tr.innerHTML = `
+          <td class="text-center">${entry.serial}।</td>
+          <td>${escapeHtml(entry.name)}</td>
+          <td class="text-center" style="${entry.qty > 0 ? 'color:var(--blue-700);font-weight:700;' : ''}">${toBn(entry.qty)} টি</td>
+          <td class="text-right tabular" style="${entry.qty > 0 ? 'font-weight:700;' : ''}">${formatCurrencyBn(entry.total)}</td>
+        `;
+        itemBody.appendChild(tr);
+      });
+
+      const listEl = document.getElementById('receipts-list');
+      listEl.innerHTML = '';
+      if (filteredReceipts.length === 0) {
+        listEl.innerHTML = '<div class="empty-msg" style="border:1px dashed var(--slate-300); border-radius:12px; background:var(--slate-50);">এই তারিখে কোনো রসিদ পাওয়া যায়নি।</div>';
+      } else {
+        filteredReceipts.forEach(r => {
+          const card = document.createElement('div');
+          card.className = 'receipt-card';
+          card.innerHTML = `
+            <div>
+              <div class="receipt-meta">
+                <span class="rec-no-tag">${escapeHtml(r.receiptNo)}</span>
+                <span class="rec-date">${formatDateBn(r.date)}</span>
+                ${r.studentName ? `<span class="rec-student">• ${escapeHtml(r.studentName)}</span>` : ''}
+              </div>
+              <div class="rec-sub">${toBn(r.items.length)} ধরনের আইটেম • মোট ${toBn(r.totalUnits || 0)} টি</div>
+            </div>
+            <div class="receipt-right">
+              <div class="rec-amount tabular">${formatCurrencyBn(r.totalAmount)}</div>
+              <div class="btn-group">
+                <button data-view-id="${r.id}" type="button" class="btn btn-dark btn-sm">রসিদ দেখুন</button>
+                <button data-del-id="${r.id}" type="button" class="btn btn-red-soft btn-sm">মুছুন</button>
+              </div>
+            </div>
+          `;
+          listEl.appendChild(card);
+        });
+
+        listEl.querySelectorAll('[data-view-id]').forEach(btn => {
+          btn.addEventListener('click', () => openReceiptModal(btn.dataset.viewId));
+        });
+        listEl.querySelectorAll('[data-del-id]').forEach(btn => {
+          btn.addEventListener('click', () => openDeleteModal(btn.dataset.delId));
+        });
+      }
+    }
+
+    function openReceiptModal(receiptId) {
+      const r = receipts.find(x => x.id === receiptId);
+      if (!r) return;
+      activeModalReceiptId = receiptId;
+
+      const rowsHtml = r.items.map(li => `
+        <tr>
+          <td class="text-center">${li.serial}।</td>
+          <td>${escapeHtml(li.name)}${li.badge ? ` <span style="font-size:11px;color:var(--amber-700);">[${escapeHtml(li.badge)}]</span>` : ''}</td>
+          <td class="text-center" style="white-space:nowrap;">${li.qty} × ₹${li.unitPrice}</td>
+          <td class="text-right tabular" style="font-weight:700;white-space:nowrap;">${formatCurrencyBn(li.lineTotal)}</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('receipt-modal-content').innerHTML = `
+        <div class="receipt-header-print">
+          <h4>পাঠ্য পুস্তক বিক্রয় রসিদ</h4>
+          <p>ষষ্ঠ শ্রেণী (Class VI) • শিক্ষাবর্ষ ২০২৭</p>
+        </div>
+        <div class="receipt-info-grid">
+          <div><span style="color:var(--slate-500);">রসিদ নং:</span> <strong class="mono">${escapeHtml(r.receiptNo)}</strong></div>
+          <div class="text-right"><span style="color:var(--slate-500);">তারিখ:</span> <strong>${formatDateBn(r.date)}</strong></div>
+          ${r.studentName ? `<div style="grid-column:1 / -1;"><span style="color:var(--slate-500);">ছাত্র/ছাত্রী:</span> <strong>${escapeHtml(r.studentName)}</strong></div>` : ''}
+        </div>
+        <table class="receipt-table">
+          <thead>
+            <tr>
+              <th class="text-center" style="width:40px;">ক্র.</th>
+              <th style="text-align:left;">বিবরণ</th>
+              <th class="text-center">সংখ্যা</th>
+              <th class="text-right">মূল্য</th>
+            </tr>
+          </thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+        <div class="receipt-total-row">
+          <span>মোট আইটেম সংখ্যা: <strong>${toBn(r.totalUnits || 0)} টি</strong></span>
+          <span class="big tabular">মোট: ${formatCurrencyBn(r.totalAmount)}</span>
+        </div>
+      `;
+
+      document.getElementById('receipt-modal').classList.remove('hidden');
+    }
+
+    function closeReceiptModal() {
+      document.getElementById('receipt-modal').classList.add('hidden');
+      activeModalReceiptId = null;
+    }
+
+    function openDeleteModal(receiptId) {
+      const r = receipts.find(x => x.id === receiptId);
+      if (!r) return;
+      pendingDeleteId = receiptId;
+      document.getElementById('delete-modal-text').textContent =
+        `রসিদ ${r.receiptNo} (${formatDateBn(r.date)}, মোট ${formatCurrencyBn(r.totalAmount)}) মুছে ফেললে প্রতিদিনের ও সর্বমোট হিসাব পুনরায় গণনা হবে।`;
+      document.getElementById('delete-modal').classList.remove('hidden');
+    }
+
+    function closeDeleteModal() {
+      document.getElementById('delete-modal').classList.add('hidden');
+      pendingDeleteId = null;
+    }
+
+    function confirmDeleteReceipt() {
+      if (!pendingDeleteId) return;
+      receipts = receipts.filter(r => r.id !== pendingDeleteId);
+      saveReceiptsToStorage();
+      closeDeleteModal();
+      renderRecords();
+      showToast('রসিদটি মুছে ফেলা হয়েছে।');
+    }
+
+    function buildReceiptText(r) {
+      const lines = [
+        'পাঠ্য পুস্তক বিক্রয় রসিদ - ২০২৭ (ষষ্ঠ শ্রেণী)',
+        `রসিদ নং: ${r.receiptNo} | তারিখ: ${formatDateBn(r.date)}`
+      ];
+      if (r.studentName) lines.push(`ছাত্র/ছাত্রী: ${r.studentName}`);
+      lines.push('--------------------------------');
+      r.items.forEach(li => {
+        const extra = li.qty > 1 ? ` (${li.qty} × ₹${li.unitPrice})` : '';
+        lines.push(`${li.serial}। ${li.name}${extra} — ₹${Number(li.lineTotal).toFixed(2)}`);
+      });
+      lines.push('--------------------------------');
+      lines.push(`মোট সংখ্যা: ${r.totalUnits} টি`);
+      lines.push(`সর্বমোট মূল্য: ₹${Number(r.totalAmount).toFixed(2)}`);
+      return lines.join('\n');
+    }
+
+    function copyText(text, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+      } else {
+        fallbackCopy(text, msg);
+      }
+    }
+
+    function fallbackCopy(text, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(msg);
+      } catch (err) {
+        showToast('কপি করা যায়নি।');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function exportCSV() {
+      if (receipts.length === 0) {
+        showToast('এক্সপোর্ট করার মতো কোনো রসিদ নেই!');
+        return;
+      }
+      const header = ['Date', 'Receipt No', 'Student Name', 'Serial', 'Item Name', 'Qty', 'Unit Price', 'Line Total', 'Receipt Total'];
+      const rows = [header.join(',')];
+      const sorted = [...receipts].sort((a, b) => a.date.localeCompare(b.date));
+      sorted.forEach(r => {
+        r.items.forEach(li => {
+          const cols = [
+            r.date, r.receiptNo, r.studentName || '', li.serial, li.name,
+            li.qty, li.unitPrice, li.lineTotal, r.totalAmount
+          ].map(v => `"${String(v).replace(/"/g, '""')}"`);
+          rows.push(cols.join(','));
+        });
+      });
+      const blob = new Blob(['\uFEFF' + rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+      downloadBlob(blob, `booklist_sales_${getTodayISO()}.csv`);
+      showToast('CSV ফাইল ডাউনলোড হয়েছে!');
+    }
+
+    function exportJSON() {
+      if (receipts.length === 0) {
+        showToast('ব্যাকআপ নেওয়ার মতো কোনো রসিদ নেই!');
+        return;
+      }
+      const payload = { version: 1, exportedAt: new Date().toISOString(), receipts };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      downloadBlob(blob, `booklist_backup_${getTodayISO()}.json`);
+      showToast('JSON ব্যাকআপ ডাউনলোড হয়েছে!');
+    }
+
+    function downloadBlob(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function importJSON(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          const list = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.receipts) ? parsed.receipts : null);
+          if (!list) {
+            showToast('অবৈধ ব্যাকআপ ফাইল!');
+            return;
+          }
+          const existingIds = new Set(receipts.map(r => r.id));
+          let added = 0;
+          list.forEach(r => {
+            if (r && r.date && Array.isArray(r.items) && !existingIds.has(r.id)) {
+              receipts.push(r);
+              added += 1;
+            }
+          });
+          saveReceiptsToStorage();
+          renderRecords();
+          showToast(`${toBn(added)} টি নতুন রসিদ রিস্টোর হয়েছে!`);
+        } catch (err) {
+          showToast('ফাইল পড়া যায়নি, সঠিক JSON ফাইল দিন।');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2600);
+    }
+
+    // Bind events
+    document.getElementById('tab-sell').addEventListener('click', () => setTab('sell'));
+    document.getElementById('tab-records').addEventListener('click', () => setTab('records'));
+
+    document.getElementById('btn-select-all').addEventListener('click', () => {
+      items.forEach(i => { i.selected = true; });
+      renderSellList();
+    });
+    document.getElementById('btn-deselect-all').addEventListener('click', () => {
+      items.forEach(i => { i.selected = false; });
+      renderSellList();
+    });
+    document.getElementById('btn-toggle-new').addEventListener('click', () => {
+      const newItems = items.filter(i => i.isNewOnly);
+      const shouldSelect = !newItems.every(i => i.selected);
+      newItems.forEach(i => { i.selected = shouldSelect; });
+      renderSellList();
+    });
+    document.getElementById('btn-reset').addEventListener('click', () => {
+      items = INITIAL_ITEMS.map(item => ({ ...item }));
+      renderSellList();
+      showToast('তালিকা রিসেট করা হয়েছে।');
+    });
+    document.getElementById('btn-copy').addEventListener('click', () => {
+      const selectedItems = items.filter(i => i.selected);
+      if (selectedItems.length === 0) {
+        showToast('কোনো আইটেম নির্বাচিত নেই!');
+        return;
+      }
+      let total = 0;
+      const lines = ['পাঠ্য পুস্তক তালিকা - ২০২৭ (ষষ্ঠ শ্রেণী)', '--------------------------------'];
+      selectedItems.forEach(item => {
+        const lineTotal = getItemTotal(item);
+        total += lineTotal;
+        const extra = item.hasQuantity ? ` (${item.quantity} × ₹${item.price})` : '';
+        const badge = item.badge ? ` [${item.badge}]` : '';
+        lines.push(`${item.serial}। ${item.name}${badge}${extra} — ₹${lineTotal.toFixed(2)}`);
+      });
+      lines.push('--------------------------------');
+      lines.push(`মোট নির্বাচিত আইটেম: ${selectedItems.length} টি`);
+      lines.push(`মোট সম্ভাব্য মূল্য: ₹${total.toFixed(2)}`);
+      copyText(lines.join('\n'), 'হিসাব ক্লিপবোর্ডে কপি করা হয়েছে!');
+    });
+    document.getElementById('btn-print').addEventListener('click', () => {
+      document.body.classList.remove('printing-receipt');
+      window.print();
+    });
+
+    document.getElementById('btn-save-receipt').addEventListener('click', saveCurrentSale);
+    document.getElementById('btn-mobile-save').addEventListener('click', saveCurrentSale);
+
+    document.getElementById('filter-date').addEventListener('change', (e) => {
+      filterDate = e.target.value;
+      renderRecords();
+    });
+    document.getElementById('btn-clear-filter').addEventListener('click', () => {
+      filterDate = 'ALL';
+      renderRecords();
+    });
+
+    document.getElementById('btn-export-csv').addEventListener('click', exportCSV);
+    document.getElementById('btn-backup-json').addEventListener('click', exportJSON);
+    document.getElementById('input-restore-json').addEventListener('change', (e) => {
+      importJSON(e.target.files[0]);
+      e.target.value = '';
+    });
+
+    document.getElementById('btn-close-receipt-modal').addEventListener('click', closeReceiptModal);
+    document.getElementById('btn-close-modal-footer').addEventListener('click', closeReceiptModal);
+    document.getElementById('btn-copy-modal-receipt').addEventListener('click', () => {
+      const r = receipts.find(x => x.id === activeModalReceiptId);
+      if (r) copyText(buildReceiptText(r), 'রসিদ কপি করা হয়েছে!');
+    });
+    document.getElementById('btn-print-modal-receipt').addEventListener('click', () => {
+      document.body.classList.add('printing-receipt');
+      window.print();
+      setTimeout(() => document.body.classList.remove('printing-receipt'), 500);
+    });
+
+    document.getElementById('btn-cancel-delete').addEventListener('click', closeDeleteModal);
+    document.getElementById('btn-confirm-delete').addEventListener('click', confirmDeleteReceipt);
+
+    // Init
+    loadReceipts();
+    document.getElementById('sale-date').value = getTodayISO();
+    document.getElementById('receipt-no').value = '';
+    renderSellList();
+  </script>
+</body>
+</html>
